@@ -15,7 +15,7 @@ import java.io.IOException;
 /**
  * Servlet implementation class RegisterController
  */
-@SuppressWarnings("serial")
+//@SuppressWarnings("serial")
 
 @WebServlet(urlPatterns = "/register")
 public class RegisterController extends HttpServlet {
